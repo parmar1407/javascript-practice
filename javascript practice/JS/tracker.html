@@ -1,0 +1,45 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Tracker</title>
+    <script src="tracker.js"></script>
+    <link rel="stylesheet" href="tracker.css">
+</head>
+
+<body>
+    <div class="main1">
+    <h1 style="background-color:lightseagreen";>Expense Tracker</h1>
+    <p>YOUR BALANCE</p>
+    <h1 id="balance">0.00</h1>
+    <div class="main">
+     <div>
+        <h4>INCOME</h4>
+        <p id="income" class="money plus">+0.00</p>
+      </div>
+      <div>
+        <h4>EXPENSE</h4>
+        <p id="expense" class="money minus">-$0.00</p>
+      </div>
+    </div>
+    <h2>History</h2>
+<div class="list">
+  <ul id="history">
+    
+  </ul>
+</div>
+
+    <h2>Add New Transaction: </h2>
+    <div class="name">
+    <p>Name: </p>
+    <input id="name" type="text">
+    </div>
+    <div class="amount">
+    <p>Amount: </p>
+    <input id="amount" type="text">
+    </div>
+    <button onclick="bt()">Add Transaction</button>
+    </div>
+    
+</body>
+</html>
